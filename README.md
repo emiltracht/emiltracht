@@ -1,6 +1,8 @@
+<!--
 <p>
   <a href="https://emil.art"><img src="assets/banner.png" width="100%" alt="Emil: five pixel art night landscapes. Opens emil.art"></a>
 </p>
+-->
 
 Hey, I'm Emil, a **designer and developer**.
 
