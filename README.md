@@ -4,7 +4,7 @@
 </p>
 -->
 
-Hey, I'm Emil, an **artist, designer and developer** from Munich.
+Hey, I'm Emil, an **artist, designer and developer**.
 
 Currently studying Computer Science & Design at LMU Munich. 
 
