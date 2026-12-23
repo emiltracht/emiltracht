@@ -4,7 +4,7 @@
 </p>
 -->
 
-Hey, I'm Emil, a **designer and developer**.
+Hey, I'm Emil, an **artist, designer and developer** from Munich.
 
 I'm building [Pixel Shader](https://pixel-shader.com), a tool for animating pixel art in the browser.
 
